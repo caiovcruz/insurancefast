@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="12.1.1" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.1" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="9.0.17" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.17" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\BuildingBlocks\InsuranceFast.Contracts\InsuranceFast.Contracts.csproj" />
+    <ProjectReference Include="..\..\BuildingBlocks\InsuranceFast.Messaging\InsuranceFast.Messaging.csproj" />
+    <ProjectReference Include="..\..\BuildingBlocks\InsuranceFast.Outbox\InsuranceFast.Outbox.csproj" />
+    <ProjectReference Include="..\InsuranceFast.PropostaService.Application\InsuranceFast.PropostaService.Application.csproj" />
+    <ProjectReference Include="..\InsuranceFast.PropostaService.Domain\InsuranceFast.PropostaService.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Inbound\" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,23 @@
+<Solution>
+  <Folder Name="/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/InsuranceFast.Contracts/InsuranceFast.Contracts.csproj" />
+    <Project Path="src/BuildingBlocks/InsuranceFast.Messaging/InsuranceFast.Messaging.csproj" />
+    <Project Path="src/BuildingBlocks/InsuranceFast.Outbox/InsuranceFast.Outbox.csproj" />
+    <Project Path="src/BuildingBlocks/InsuranceFast.Shared/InsuranceFast.Shared.csproj" />
+  </Folder>
+  <Folder Name="/ContratacaoService/">
+    <Project Path="src/ContratacaoService/InsuranceFast.ContratacaoService.API/InsuranceFast.ContratacaoService.API.csproj" />
+    <Project Path="src/ContratacaoService/InsuranceFast.ContratacaoService.Application/InsuranceFast.ContratacaoService.Application.csproj" />
+    <Project Path="src/ContratacaoService/InsuranceFast.ContratacaoService.Domain/InsuranceFast.ContratacaoService.Domain.csproj" />
+    <Project Path="src/ContratacaoService/InsuranceFast.ContratacaoService.Adapters/InsuranceFast.ContratacaoService.Adapters.csproj" />
+    <Project Path="src/ContratacaoService/InsuranceFast.ContratacaoService.IntegrationTest/InsuranceFast.ContratacaoService.IntegrationTest.csproj" />
+    <Project Path="src/ContratacaoService/InsuranceFast.ContratacaoService.Test/InsuranceFast.ContratacaoService.Test.csproj" />
+  </Folder>
+  <Folder Name="/PropostaService/">
+    <Project Path="src/PropostaService/InsuranceFast.PropostaService.API/InsuranceFast.PropostaService.API.csproj" />
+    <Project Path="src/PropostaService/InsuranceFast.PropostaService.Application/InsuranceFast.PropostaService.Application.csproj" />
+    <Project Path="src/PropostaService/InsuranceFast.PropostaService.Domain/InsuranceFast.PropostaService.Domain.csproj" />
+    <Project Path="src/PropostaService/InsuranceFast.PropostaService.Adapters/InsuranceFast.PropostaService.Adapters.csproj" />
+    <Project Path="src/PropostaService/InsuranceFast.PropostaService.Test/InsuranceFast.PropostaService.Test.csproj" />
+  </Folder>
+</Solution>

@@ -25,6 +25,7 @@ Sistema desenvolvido para gerenciamento de propostas de seguro e efetivação de
 # Arquitetura
 
 A solução segue uma abordagem baseada em **Arquitetura Hexagonal (Ports and Adapters)**, buscando o desacoplamento entre regras de negócio e infraestrutura.
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/32b2a8f9-1ab5-4670-b06a-5665c4ee6a8a" />
 
 ---
 
